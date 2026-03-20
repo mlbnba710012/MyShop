@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\permissionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\permissionattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/._sqlexpress/MyShopDB/True/SqlTable/dbo.Carts.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|c:\\users\\admin\\desktop\\\u5C08\u6848\u7DF4\u7FD2\\myshop\\starterm\\views\\shop\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B93793AE-9D5F-4CAD-8AF2-8199AAED7746}|StarterM\\StarterM.csproj|solutionrelative:starterm\\views\\shop\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 236,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\appsettings.json",
+              "RelativeDocumentMoniker": "StarterM\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\appsettings.json",
+              "RelativeToolTip": "StarterM\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T03:56:40.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "StarterM\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "StarterM\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-05T05:36:05.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PermissionAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\PermissionAttribute.cs",
+              "RelativeDocumentMoniker": "StarterM\\PermissionAttribute.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\PermissionAttribute.cs",
+              "RelativeToolTip": "StarterM\\PermissionAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:33:22.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "StarterM\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "StarterM\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T05:31:15.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "StarterM\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "StarterM\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T05:32:37.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "StarterM\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "StarterM\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:24:52.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StarterM\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StarterM\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:30:18.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Views\\Shop\\ProductDetail.cshtml",
+              "RelativeDocumentMoniker": "StarterM\\Views\\Shop\\ProductDetail.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Views\\Shop\\ProductDetail.cshtml",
+              "RelativeToolTip": "StarterM\\Views\\Shop\\ProductDetail.cshtml",
+              "ViewState": "AgIAACUBAAAAAAAAAAAwwDABAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-02T05:22:21.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "StarterM\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "StarterM\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAA1wF4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:22:16.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dbo.Carts.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/._sqlexpress/MyShopDB/True/SqlTable/dbo.Carts.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/._sqlexpress/MyShopDB/True/SqlTable/dbo.Carts.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-04T06:18:58.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "StarterM\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\\u5C08\u6848\u7DF4\u7FD2\\MyShop\\StarterM\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "StarterM\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:25:15.208Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
